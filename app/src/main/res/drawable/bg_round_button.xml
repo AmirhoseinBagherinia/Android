@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- رنگ خاکستری تیره برای دکمه‌های کوچک -->
+    <solid android:color="#2A2A38" />
+    <!-- گوشه‌های کمی گرد -->
+    <corners android:radius="12dp" />
+</shape>

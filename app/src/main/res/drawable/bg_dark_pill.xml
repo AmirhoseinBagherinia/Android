@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- رنگ تیره و نیمه‌شفاف برای بج IMDb روی کارت فیلم (حذف اون کادر سفید) -->
+    <solid android:color="#CC1C1F22" />
+
+    <!-- گوشه‌های کاملاً گرد برای ایجاد حالت کپسولی -->
+    <corners android:radius="100dp" />
+</shape>

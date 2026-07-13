@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- رنگ تیره مایل به سرمه‌ای برای منوی پایین -->
+    <solid android:color="#1F1F2E" />
+    <!-- گرد کردن زیاد گوشه‌ها برای حالت شناور -->
+    <corners android:radius="30dp" />
+</shape>

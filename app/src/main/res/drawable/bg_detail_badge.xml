@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- رنگ خاکستری تیره برای کادرهای اطلاعات (سال و زمان) در صفحه جزئیات -->
+    <solid android:color="#2A2C38" />
+
+    <!-- گوشه‌های کمی گرد شده متناسب با طرح اصلی -->
+    <corners android:radius="8dp" />
+</shape>

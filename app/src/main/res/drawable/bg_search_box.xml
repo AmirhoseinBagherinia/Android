@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- رنگ سفید برای پس‌زمینه سرچ -->
+    <solid android:color="#FFFFFF" />
+    <!-- گرد کردن گوشه‌ها -->
+    <corners android:radius="24dp" />
+</shape>
